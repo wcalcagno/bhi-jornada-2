@@ -1,0 +1,29 @@
+ticket_id;prioridad;fecha_hora_apertura;fecha_hora_respuesta;fecha_hora_cierre;horas_respuesta;equipo;descripcion;abierto_en_ventana_programada
+TK-4101;P2;2026-11-02 09:12;2026-11-02 12:40;2026-11-02 18:05;3.5;Linea 1 - Compresor;Alarma de alta temperatura en compresor C-02;NO
+TK-4102;P3;2026-11-03 11:05;2026-11-04 09:30;2026-11-06 16:20;22.4;SCADA;Tag de caudal sin actualizar en pantalla general;NO
+TK-4103;P1;2026-11-03 22:40;2026-11-03 23:55;2026-11-04 04:10;1.2;Linea 2 - Variadores;Parada no programada por falla de variador VF-07;NO
+TK-4104;P3;2026-11-04 08:30;2026-11-05 10:35;2026-11-07 12:00;26.1;Historico;Reporte de tendencias con huecos de datos;NO
+TK-4105;P2;2026-11-05 14:20;2026-11-05 19:50;2026-11-06 11:30;5.5;Linea 1 - Bombas;Vibracion fuera de rango en bomba P-14;NO
+TK-4106;P2;2026-11-06 08:05;2026-11-06 19:05;2026-11-07 09:40;11.0;Instrumentacion;Transmisor de presion con lectura erratica;NO
+TK-4107;P3;2026-11-06 16:45;2026-11-07 21:10;2026-11-09 10:15;28.4;SCADA;Alarma repetitiva sin reconocer en consola;NO
+TK-4108;P1;2026-11-07 06:15;2026-11-07 07:40;2026-11-07 13:25;1.4;Linea 2 - PLC;Perdida de comunicacion con PLC de linea 2;NO
+TK-4109;P2;2026-11-09 10:00;2026-11-09 15:20;2026-11-10 08:50;5.3;Linea 1 - Compresor;Fuga de aire en red de instrumentacion;NO
+TK-4110;P3;2026-11-09 17:30;2026-11-10 20:05;2026-11-12 14:00;26.6;Reportes;Informe diario de produccion no se genero;NO
+TK-4111;P2;2026-11-10 09:45;2026-11-10 14:10;2026-11-11 10:20;4.4;Instrumentacion;Calibracion vencida en caudalimetro FQ-03;NO
+TK-4112;P1;2026-11-11 03:20;2026-11-11 04:35;2026-11-11 09:15;1.2;Linea 1 - Tablero;Disparo de proteccion en tablero principal;NO
+TK-4113;P3;2026-11-11 15:10;2026-11-12 21:40;2026-11-14 11:00;30.5;SCADA;Usuario sin permisos en vista de operacion;NO
+TK-4114;P2;2026-11-12 08:25;2026-11-12 13:55;2026-11-13 09:30;5.5;Linea 2 - Bombas;Sello mecanico con filtracion menor;NO
+TK-4115;P3;2026-11-13 10:40;2026-11-14 14:20;2026-11-17 10:00;27.7;Historico;Exportacion de datos horarios incompleta;NO
+TK-4116;P2;2026-11-14 09:00;2026-11-16 01:30;2026-11-17 15:40;40.5;Linea 1 - Compresor;Revision de set points tras detencion programada;SI
+TK-4117;P3;2026-11-15 11:20;2026-11-17 15:50;2026-11-19 09:10;52.5;SCADA;Reconfiguracion de pantallas tras mantenimiento;SI
+TK-4118;P2;2026-11-16 08:10;2026-11-18 21:25;2026-11-19 17:00;61.2;Instrumentacion;Reinstalacion de transmisores retirados en parada;SI
+TK-4119;P1;2026-11-17 19:50;2026-11-17 21:05;2026-11-18 02:30;1.2;Linea 2 - Variadores;Falla intermitente en variador VF-11;NO
+TK-4120;P2;2026-11-18 10:15;2026-11-18 16:40;2026-11-19 11:25;6.4;Linea 1 - Bombas;Ruido anormal en bomba P-09;NO
+TK-4121;P3;2026-11-19 09:30;2026-11-20 13:05;2026-11-23 10:40;27.6;Reportes;Indicador de disponibilidad desalineado;NO
+TK-4122;P2;2026-11-20 13:40;2026-11-20 18:10;2026-11-21 10:05;4.5;Linea 2 - PLC;Bloque de control sin respaldo actualizado;NO
+TK-4123;P1;2026-11-21 08:05;2026-11-21 09:30;2026-11-21 15:50;1.4;Linea 1 - Compresor;Detencion por baja presion de aceite;NO
+TK-4124;P3;2026-11-23 11:50;2026-11-24 15:25;2026-11-26 12:10;27.6;SCADA;Tag duplicado en servidor de datos;NO
+TK-4125;P2;2026-11-24 09:20;2026-11-24 15:05;2026-11-25 10:30;5.8;Instrumentacion;Verificacion de lazo de control TIC-21;NO
+TK-4126;P2;2026-11-25 14:05;2026-11-25 20:35;2026-11-26 16:15;6.5;Linea 2 - Bombas;Ajuste de variador en bomba P-21;NO
+TK-4127;P3;2026-11-26 10:30;2026-11-27 14:15;2026-11-30 11:00;27.8;Historico;Agregacion diaria con desfase de una hora;NO
+TK-4128;P1;2026-11-27 23:10;2026-11-28 00:20;2026-11-28 06:45;1.2;Linea 1 - Tablero;Alarma de aislacion en tablero de fuerza;NO

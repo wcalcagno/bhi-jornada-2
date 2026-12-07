@@ -1,0 +1,13 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporales de Office
+~$*
+*.tmp
+
+# Entornos
+.venv/
+__pycache__/
+.ipynb_checkpoints/

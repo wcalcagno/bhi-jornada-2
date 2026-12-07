@@ -1,0 +1,23 @@
+De:      Rodrigo Pizarro <rpizarro@bhi.cl>
+Para:    Control de Gestion <cgestion@bhi.cl>
+CC:      Gerencia Comercial
+Fecha:   10 de agosto de 2026, 17:22
+Asunto:  RE: consulta por folio 50032 - pedido grande Minera Altiplano
+
+Hola,
+
+Respondo la consulta: el folio 50032 del 8 de agosto por 10 variadores VF-30
+($18.900.000 netos) es correcto y esta respaldado.
+
+Corresponde a la primera liberacion del contrato marco CM-2026-014 firmado con
+MINERA ALTIPLANO SPA en julio. El contrato compromete 24 variadores en 18 meses
+y se factura por liberaciones parciales a precio de lista, sin descuento, porque
+el beneficio del cliente esta en el plazo de pago (90 dias) y no en el precio.
+
+Es el pedido unitario mas grande del trimestre, pero no es un error ni un dato
+atipico que haya que depurar. Orden de compra del cliente: OC-MA-77451.
+Guia de despacho 118334. Todo conforme.
+
+Saludos,
+Rodrigo Pizarro
+Jefe de Ventas - Zona Sur
