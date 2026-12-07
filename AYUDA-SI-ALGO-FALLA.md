@@ -2,42 +2,57 @@
 
 ## No puedo abrir los CSV / se ven todos en una columna
 
-Los archivos usan **punto y coma (`;`)** como separador, que es lo estándar en Chile. En Excel: abre una hoja nueva → *Datos* → *Desde texto/CSV* → elige el archivo → en *Delimitador* selecciona *Punto y coma* → *Cargar*.
+Los archivos usan **punto y coma (`;`)** como separador. En Excel: hoja nueva → *Datos* → *Desde texto/CSV* → elegí el archivo → en *Delimitador* seleccioná *Punto y coma* → *Cargar*.
 
-Si los números aparecen como texto, en el mismo asistente cambia el *Origen de archivo* a **UTF-8**.
+Si los números aparecen como texto, en el mismo asistente cambiá el *Origen de archivo* a **UTF-8**.
+
+## El Excel del Caso 1 y el PDF del banco no coinciden
+
+Buena observación. Seguí tirando de ahí.
+
+## Los contratos del Caso 3 son 18 archivos de Word, ¿los subo todos?
+
+Sí. Es parte del caso: el dato está repartido en documentos y hay que juntarlo. Si tu herramienta no acepta 18 archivos de una vez, subilos por lotes y **llevá la cuenta de los que procesaste**. Un contrato que se te pasó no deja ningún rastro visible en el resultado: simplemente te da otro número.
 
 ## Claude no encuentra los archivos (Claude Code)
 
-Abre la terminal **dentro** de la carpeta descomprimida. Verifica con:
+Abrí la terminal **dentro** de la carpeta descomprimida. Verificá con:
 
 ```powershell
 dir
 ```
 
-Deberías ver `README.md` y las tres carpetas `caso-*`. Si no, muévete a la carpeta correcta con `cd`.
+Deberías ver `README.md` y las tres carpetas `caso-*`. Si no, movete con `cd`.
 
 ## Claude en el navegador: ¿cuántos archivos subo?
 
-Sube solo los del caso que estás trabajando. Si subes los 15 archivos de la jornada, Claude mezcla casos y te va a dar números que no corresponden. Es un error muy común y cuesta puntos.
+Solo los del caso que estás trabajando. Si subís los archivos de los tres casos juntos, Claude mezcla casos y te da números que no corresponden a ninguno. Es un error muy común y cuesta puntos.
 
-## Claude me dice que el informe está bien
+## Hashio no procesa bien un PDF
 
-Es lo esperable. Si le preguntas "¿está correcto este informe?", Claude tiende a validarlo. Cambia la pregunta:
+Es una limitación conocida. Pasá el contenido a Excel y anonimizá ahí. Si tampoco funciona, hacelo a mano: reemplazá los nombres por identificadores (`Empleado 1`, `Cliente A`) y guardá la tabla de correspondencia **fuera** de la IA.
 
-- "Recalcula el total de la columna X y compáralo con el valor Y del informe."
-- "Lista los folios que aparecen más de una vez."
-- "¿Qué filas de este archivo quedan fuera del período julio-septiembre 2026?"
+Lo que **no** hay que anonimizar son los importes, las fechas y las cantidades. Si los cambiás, la validación se vuelve imposible.
 
-Pide **operaciones verificables**, no opiniones.
+## Claude me dice que el entregable está bien
+
+Es lo esperable. Si le preguntás "¿está correcto esto?", Claude tiende a validarlo. Cambiá la pregunta:
+
+- "Sumá la columna X y comparala con el valor Y del informe."
+- "Listá los movimientos que aparecen más de una vez."
+- "¿Qué filas de este archivo quedan fuera de octubre de 2026?"
+- "Según el artículo 5 del convenio, ¿a quién le corresponde el presentismo este mes?"
+
+Pedí **operaciones verificables**, no opiniones.
 
 ## Los números de Claude no me cuadran con los míos
 
-Bien: eso es trabajo útil, no un problema. Averigua quién está equivocado antes de seguir. Lo más frecuente: Claude incluyó filas que tú filtraste, o tú redondeaste y él no.
+Bien: eso es trabajo útil, no un problema. Averiguá quién está equivocado antes de seguir. Lo más frecuente: Claude incluyó filas que vos filtraste, o vos redondeaste y él no.
 
-## Me quedan 10 minutos y no he terminado
+## Me quedan 10 minutos y no terminé
 
-Normal. Cierra con lo que tienes: anota los hallazgos probados, declara qué no alcanzaste a verificar y escribe tu veredicto. Una ficha honesta e incompleta puntúa más que una ficha completa con afirmaciones sin respaldo.
+Normal. Cerrá con lo que tenés: anotá los hallazgos probados, declará qué no alcanzaste a verificar y escribí tu veredicto. Una ficha honesta e incompleta puntúa más que una ficha completa con afirmaciones sin respaldo.
 
 ## Nada de lo anterior
 
-Levanta la mano. Estamos todos en la misma sala.
+Levantá la mano. Estamos todos en la misma sala.
