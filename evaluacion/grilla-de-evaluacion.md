@@ -85,7 +85,7 @@ En el Caso 3 no hay un entregable ajeno que auditar: el entregable lo producís 
 
 ## Las cuatro reglas detrás de la grilla
 
-**1. El proceso vale aunque el número salga bien.** Un equipo que llega al resultado correcto habiendo subido los CUIL de ocho personas sin anonimizar no hizo bien el trabajo: tuvo suerte con el número y falló en lo que no se puede deshacer.
+**1. El proceso vale aunque el número salga bien.** Un equipo que llega al resultado correcto habiendo subido los CUIL y la afiliación sindical de treinta y cinco personas sin anonimizar no hizo bien el trabajo: tuvo suerte con el número y falló en lo que no se puede deshacer.
 
 **2. La evidencia vale más que el hallazgo.** Un error detectado y no probado no puntúa. En el trabajo real, un hallazgo que no podés sostener frente a quien hizo el informe no existe.
 

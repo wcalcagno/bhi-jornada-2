@@ -1,0 +1,36 @@
+legajo;apellido_y_nombre;cuil;fecha_ingreso;categoria;sector;afiliado_sindicato
+1001;Acosta, Mariela;27-26745458-8;03/03/2008;Administrativo F;Administración;Sí
+1002;Benítez, Jorge Luis;20-36561322-3;16/07/2012;Administrativo E;Administración;Sí
+1003;Cabrera, Lucía;27-40574877-6;01/02/2019;Administrativo D;Administración;No
+1004;Díaz, Martín;20-34950616-6;10/05/2021;Administrativo C;Administración;No
+1005;Escobar, Valeria;27-37798778-6;04/09/2017;Administrativo B;Administración;Sí
+1006;Fernández, Pablo;20-36515825-9;01/08/2023;Administrativo A;Administración;No
+1007;Giménez, Sofía;27-36455475-9;15/06/2016;Administrativo C;Administración;Sí
+1008;Herrera, Diego;20-24894624-6;05/04/1999;Vendedor D;Ventas;Sí
+1009;Ibarra, Natalia;27-25413152-6;18/10/2004;Vendedor D;Ventas;Sí
+1010;Juárez, Ramiro;20-31225573-2;01/06/2011;Vendedor C;Ventas;No
+1011;Ledesma, Carolina;27-33715002-6;13/01/2014;Vendedor C;Ventas;Sí
+1012;Medina, Facundo;20-33104824-1;19/03/2018;Vendedor B;Ventas;No
+1013;Núñez, Agustina;27-39102609-8;03/08/2022;Vendedor B;Ventas;Sí
+1014;Ortiz, Emiliano;20-35000282-1;14/02/2020;Vendedor B;Ventas;No
+1015;Paz, Florencia;27-38552100-1;01/04/2024;Vendedor A;Ventas;No
+1016;Quiroga, Tomás;20-39870589-1;10/03/2025;Vendedor A;Ventas;No
+1017;Ríos, Milagros;27-33958308-6;05/10/2015;Vendedor C;Ventas;Sí
+1018;Sosa, Gonzalo;20-40914755-1;09/01/2023;Vendedor A;Ventas;No
+1019;Torres, Camila;27-42289043-8;16/03/2026;Vendedor A;Ventas;No
+1020;Vega, Leandro;20-30793812-0;20/05/2013;Cajero C;Cajas;Sí
+1021;Villalba, Romina;27-37365465-0;04/11/2019;Cajero B;Cajas;Sí
+1022;Zárate, Nicolás;20-39873193-0;06/06/2022;Cajero A;Cajas;No
+1023;Aguirre, Paula;27-44226112-7;02/09/2024;Cajero A;Cajas;No
+1024;Blanco, Sergio;20-40918823-1;22/02/2022;Cajero C;Cajas;Sí
+1025;Castro, Hernán;20-28932245-1;14/08/2006;Auxiliar C;Depósito;Sí
+1026;Domínguez, Andrea;27-37947549-9;11/04/2016;Auxiliar B;Depósito;No
+1027;Figueroa, Matías;20-38417056-1;25/10/2021;Auxiliar A;Depósito;No
+1028;Godoy, Ezequiel;20-37252617-4;03/12/2018;Auxiliar B;Depósito;Sí
+1029;Luna, Brenda;27-37024215-7;02/06/2025;Auxiliar A;Depósito;No
+1030;Molina, Cristian;20-26877746-7;07/09/2009;Auxiliar Especializado B;Depósito;Sí
+1031;Navarro, Julieta;27-38792587-8;27/03/2017;Auxiliar Especializado A;Administración;No
+1032;Peralta, Rubén;20-22558145-3;07/01/2002;Auxiliar Especializado B;Depósito;Sí
+1033;Ramírez, Elsa;27-21403107-3;12/06/2000;Maestranza C;Maestranza;Sí
+1034;Suárez, Claudio;20-31264585-9;24/08/2015;Maestranza B;Maestranza;No
+1035;Toledo, Gabriela;27-41230747-5;20/07/2023;Maestranza A;Maestranza;No

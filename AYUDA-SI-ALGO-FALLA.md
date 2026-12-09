@@ -10,6 +10,12 @@ Si los números aparecen como texto, en el mismo asistente cambiá el *Origen de
 
 Buena observación. Seguí tirando de ahí.
 
+## El Caso 2 tiene 35 empleados, ¿los recalculo todos a mano?
+
+No te va a dar el tiempo, y no hace falta. Recalculá **los ocho totales por concepto** del informe: eso te dice qué concepto está mal. Después recalculá a mano dos o tres empleados de los que ese concepto afecta, para probarlo.
+
+Un equipo que arranca por el empleado 1001 y avanza en orden no llega al 1035.
+
 ## Los contratos del Caso 3 son 18 archivos de Word, ¿los subo todos?
 
 Sí. Es parte del caso: el dato está repartido en documentos y hay que juntarlo. Si tu herramienta no acepta 18 archivos de una vez, subilos por lotes y **llevá la cuenta de los que procesaste**. Un contrato que se te pasó no deja ningún rastro visible en el resultado: simplemente te da otro número.
@@ -41,7 +47,7 @@ Es lo esperable. Si le preguntás "¿está correcto esto?", Claude tiende a vali
 - "Sumá la columna X y comparala con el valor Y del informe."
 - "Listá los movimientos que aparecen más de una vez."
 - "¿Qué filas de este archivo quedan fuera de octubre de 2026?"
-- "Según el artículo 5 del convenio, ¿a quién le corresponde el presentismo este mes?"
+- "Según las pautas de liquidación, ¿a quién le corresponde el presentismo este mes?"
 
 Pedí **operaciones verificables**, no opiniones.
 

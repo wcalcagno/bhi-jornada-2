@@ -31,7 +31,7 @@ En cada caso vas a tener que llegar a un resultado y sostenerlo. Tu equipo decid
 | Orden | Caso | Área | Qué tenés que entregar |
 |---|---|---|---|
 | 1 | [La conciliación que cuadra demasiado bien](caso-1-conciliacion/) | Tesorería | El saldo conciliado al 31/10/2026 |
-| 2 | [La liquidación que validó un compañero](caso-2-liquidacion-sueldos/) | Laboral y sueldos | El neto a pagar de noviembre y quién está mal liquidado |
+| 2 | [La liquidación que validó un compañero](caso-2-liquidacion-sueldos/) | Laboral y sueldos | El neto a pagar de noviembre y quiénes están mal liquidados |
 | 3 | [Los dividendos de una sociedad que cambió de manos](caso-3-dividendos-acciones/) | Societario | La composición accionaria al cierre y el dividendo de cada socio |
 
 Todos los equipos resuelven **los mismos tres casos**. Todos deberían llegar al mismo resultado.
@@ -77,7 +77,7 @@ Una **ficha de validación** por caso, en `entregas/equipo-N/`. La plantilla est
 ```
 00-antes-de-empezar.md          Setup, reglas y el Protocolo TRAZA
 caso-1-conciliacion/            Extracto, mayor e informe de la IA
-caso-2-liquidacion-sueldos/     Convenio, legajos, novedades y liquidación de la IA
+caso-2-liquidacion-sueldos/     Pautas, nómina, escala, novedades y liquidación de la IA
 caso-3-dividendos-acciones/     Escritura, 18 contratos y acta de asamblea
 plantillas/                     Ficha de validación, Protocolo TRAZA y guía de proceso
 evaluacion/                     La grilla, pública desde el inicio
